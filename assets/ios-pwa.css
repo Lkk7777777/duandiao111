@@ -1,0 +1,97 @@
+/* iPhone 网页版 / PWA 专用样式 */
+body.ios-pwa {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@supports (height: -webkit-fill-available) {
+  body.ios-pwa .app { height: -webkit-fill-available; }
+}
+
+@supports (height: 100dvh) {
+  body.ios-pwa .app { height: 100dvh; }
+}
+
+/* 避免 iOS Safari 聚焦搜索框/筛选框时自动放大页面 */
+body.ios-pwa input,
+body.ios-pwa select,
+body.ios-pwa textarea {
+  font-size: 16px !important;
+}
+
+/* 主屏幕独立运行时避开底部手势条及横屏刘海区域 */
+@media (display-mode: standalone) {
+  body.ios-pwa .app {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+    padding-left: env(safe-area-inset-left, 0px);
+    padding-right: env(safe-area-inset-right, 0px);
+  }
+}
+
+/* 启动时显示完整版权与使用声明（PWA 没有原生的启动弹窗） */
+body.ios-pwa .ios-legal {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: calc(18px + env(safe-area-inset-top, 0px)) 16px calc(18px + env(safe-area-inset-bottom, 0px));
+  background: rgba(6, 16, 30, .8);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+body.ios-pwa .ios-legal[hidden] { display: none !important; }
+
+body.ios-pwa .ios-legal-card {
+  width: min(560px, 100%);
+  max-height: min(88vh, 760px);
+  max-height: min(88dvh, 760px);
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+  padding: 22px 18px 16px;
+  border-radius: 18px;
+  background: #fff;
+  border: 1px solid rgba(255, 255, 255, .45);
+  box-shadow: 0 24px 70px rgba(2, 10, 22, .42);
+  color: #243247;
+}
+body.ios-pwa .ios-legal-card h2 {
+  margin: 0 0 14px;
+  color: #0f172a;
+  font-size: 19px;
+  line-height: 1.35;
+  letter-spacing: .01em;
+}
+body.ios-pwa .ios-legal-card p {
+  margin: 0 0 10px;
+  font-size: 14px;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+body.ios-pwa .ios-legal-card p:first-of-type {
+  color: #0f172a;
+  font-weight: 700;
+}
+body.ios-pwa .ios-legal-card .ios-legal-contact {
+  margin-top: 12px;
+  padding-top: 11px;
+  border-top: 1px solid #e7ecf2;
+  color: #43546a;
+}
+body.ios-pwa .ios-legal-accept {
+  display: block;
+  width: 100%;
+  min-height: 46px;
+  margin-top: 16px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 11px;
+  background: #1a73e8;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: .02em;
+  touch-action: manipulation;
+}
+body.ios-pwa .ios-legal-accept:active { background: #0b57d0; }

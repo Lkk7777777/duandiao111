@@ -1,0 +1,3 @@
+﻿species_id,species_name,scientific_name,locality,river,country,country_iso,lat,lng,precision,label_side,source_id,source_note,note
+apistogramma-elizabethae,伊丽莎白短鲷,Apistogramma elizabethae,特罗旺 Trovao,瓦乌佩斯河下游,巴西,BRA,0.0333,-67.4333,exact,right,duan-diao-shi-ye,原文给出 0°02′N、67°26′W,示例行，可删除
+taeniacara-candidi,蓝袖短鲷,Taeniacara candidi,马瑙斯 Manaus,内格罗河下游,巴西,BRA,-3.1019,-60.025,city,left,duan-diao-shi-ye-2,城市参考点,示例行，可删除

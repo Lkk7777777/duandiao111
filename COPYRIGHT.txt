@@ -1,0 +1,27 @@
+短鲷视野-南美短鲷分布图谱 · 手机版
+========================================
+
+版权所有 © 短鲷视野 · Vince Pao
+保留所有权利。All rights reserved.
+
+本应用仅供学术交流使用，不得用于商业用途。
+
+数据来源：
+短鲷视野·Vince Pao/Tom Christoffersen /Mike Wise/Roland Kipper等。
+
+鱼种档案中的照片归原饲养者或拍摄者所有。
+
+鱼点除模式产地有准确坐标外，其余坐标均为大概位置，仅作参考。
+
+使用者可关注微信公众号“短鲷视野”后台私信联系作者。
+
+应用内鱼种、鱼点、文字等内容的版权归短鲷视野 · Vince Pao
+及各原始权利人所有。未经许可，不得复制、传播、改编或用于
+任何商业用途。
+
+Mike Wise、Tom Christoffersen 分类名录资料版权归
+其原作者所有；Roland Kipper 模式产地地图与照片版权归
+Roland Kipper 及原拍摄者所有。
+
+Esri 底图、Natural Earth、HydroRIVERS、Leaflet 等第三方
+组件与数据依其各自许可使用。
